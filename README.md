@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎵 Musico
+# 🎵 Musco
 
 **A high-quality, self-hosted Discord music bot powered by Lavalink.**
 
