@@ -1,4 +1,0 @@
-# Optional: Bengali text-to-speech (/say, /voices)
-transformers
-torch
-numpy
