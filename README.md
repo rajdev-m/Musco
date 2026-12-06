@@ -61,8 +61,8 @@ Slash commands *and* prefix commands · interactive player controls · queue, lo
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/musico.git
-cd musico
+git clone https://github.com/<your-username>/musco.git
+cd musco
 
 # 2. Create a virtual environment
 python -m venv venv
@@ -89,7 +89,7 @@ All settings live in `.env`. Copy [`.env.example`](.env.example) and fill it in.
 | `DISCORD_TOKEN` | – | **Required.** Your bot token |
 | `GUILD_ID` | *(empty)* | Sync slash commands instantly to one server (handy for development) |
 | `ALLOWED_SERVER` | *(empty)* | Restrict the bot to specific servers. Comma/space separated IDs or invite links |
-| `BOT_NAME` | `Musico` | Name shown in embeds |
+| `BOT_NAME` | `Musco` | Name shown in embeds |
 | `BOT_CREDIT` | *(empty)* | Optional credit line shown in `/about` and footers |
 | `LAVALINK_URL` / `LAVALINK_PORT` | `127.0.0.1` / `2333` | Lavalink host and port |
 | `LAVALINK_PASSWORD` | – | Lavalink password |
@@ -125,14 +125,14 @@ Most commands work both as a slash command (`/play`) and with a text prefix (def
 ## Docker
 
 ```bash
-docker build -t musico .
-docker run -d --name musico --env-file .env --restart unless-stopped musico
+docker build -t musco .
+docker run -d --name musco --env-file .env --restart unless-stopped musco
 ```
 
 Include Bengali TTS in the image:
 
 ```bash
-docker build --build-arg WITH_TTS=true -t musico .
+docker build --build-arg WITH_TTS=true -t musco .
 ```
 
 > If Lavalink runs on the host machine, set `LAVALINK_URL` to an address reachable from inside the container (for example `host.docker.internal`), or run both in a shared Docker network.
@@ -150,7 +150,7 @@ The model is downloaded automatically on first use.
 ## Project structure
 
 ```text
-musico/
+musco/
 ├── bot.py                 # Bot entry point (commands, player, UI)
 ├── assets/emojis/         # Icons uploaded as custom emojis for player buttons
 ├── requirements.txt       # Core dependencies
