@@ -1,0 +1,8 @@
+discord.py[voice]>=2.4.0
+wavelink>=3.3.0
+yt-dlp>=2024.11.18
+spotipy>=2.24.0
+python-dotenv>=1.0.1
+aiohttp
+PyNaCl
+audioop-lts; python_version >= "3.13"
